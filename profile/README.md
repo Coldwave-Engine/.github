@@ -41,21 +41,21 @@ Everywhere else, build `frost` from the [source](https://github.com/Coldwave-Eng
 ## Why it is different
 
 - **A run replays.** Sixty fixed steps a second and one checksum a step, the same on the desktop and in a browser. A recorded play is the test: `frost test` replays it and shows the first step where a change made the game go another way.
-- **Change the game while it runs.** Save a Luau script and it is in the running game in 20 to 40 milliseconds, with the world still alive.
+- **Change the game while it runs.** Save a script and the running game takes it, without a restart.
 - **The engine is a server.** The editor, the command line and a coding agent are equal clients of one protocol, also served as MCP tools: step the game, read and write its world, swap a script, capture a frame.
-- **Small.** An empty game is 4.0 MB on the desktop and 0.82 MB in a browser with gzip.
+- **Small.** An empty game is 6.7 MB on the desktop and 1.56 MB in a browser with gzip (WebGPU).
 - **Free.** Any game, any size, commercial included. No fee, no revenue share, no account.
 
 ## Repositories
 
-| | |
+| Repository | What it is |
 | --- | --- |
 | [**coldwave**](https://github.com/Coldwave-Engine/coldwave) | The engine and its one tool, `frost`: make, play, check, test, profile and export a game. |
 | [**coldwave-editor**](https://github.com/Coldwave-Engine/coldwave-editor) | The editor, where you and your agents work in the same game. Built from source for now. |
 
 ## Where it stands
 
-Coldwave 0.5 is the first public version, and it is young. Everything is built and tested on Macs with Apple silicon. Linux builds from source, Windows has not been run yet, and the download is not signed. [What works today](https://coldwave.sh/status) is the full list, kept true with each change.
+Coldwave 0.5 is the first public version, and it is young. Everything is built and tested on Macs with Apple silicon. Linux and Windows are early: you build them from source, and Windows has no C# yet. The download is not signed. [What works today](https://coldwave.sh/status) is the full list, kept true with each change.
 
 Source available under the [Coldwave License](https://coldwave.sh/license): free for any game; you may change the engine and share it; you may not sell it as a game engine.
 
